@@ -1,0 +1,11 @@
+<!-- Words for this package. The first part of a text that fits is replaced when it is shown, and what is between braces
+     is worked out at that moment: button('use') is the key or the button that the player uses right now. -->
+<texts>
+  <replace>
+    <was><![CDATA[I could stand on the red plate and pay my respects.]]></was>
+    <now><![CDATA[I could stand on the red plate and press {button('use')} to pay my respects.]]></now>
+  </replace>
+  <name of="MemeBot">MemeBot</name>
+  <name of="Item_Meme_Plaza_Egg">Golden egg</name>
+  <name of="Last_Doughnut">The last doughnut</name>
+</texts>

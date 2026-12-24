@@ -1,0 +1,12 @@
+<!-- A mystery with three places of the game, four people and six pieces of evidence. It has no models of its own, only texts, scripts and pictures.
+     How it is made, step by step: docs/making-mysteries.md in the repository of the port -->
+<mod id="lilac" name="The Lilac Letter" version="1.0" api="1" author="the Demystified Port" license="GPL-3.0-or-later">
+  <description>Somebody has put a letter under Kit's pillow. It smells of lilac, and nobody wants to have written it.</description>
+  <case title="The Lilac Letter" picture="letter.png" area="Attic" entry="Spawn_KitNextDay" player="Kit" proofs="3">
+    <page picture="armchair.png" text="End_1"/>
+    <page text="End_2"/>
+    <page picture="newspaper.png" text="End_3"/>
+    <page text="End_4"/>
+  </case>
+  <save flags="Flag_lilac_Began" items="Item_lilac_Letter Item_lilac_Stick Item_lilac_Sprig Item_lilac_Pictures Item_lilac_Ink Item_lilac_Blotter"/>
+</mod>

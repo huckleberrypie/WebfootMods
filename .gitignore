@@ -1,0 +1,20 @@
+# Made by tools/build_blender_addon.py and the add-on
+/output/
+
+# Files of the original game never belong into this repository.
+gamedata/
+AGWebfoot_unpacked/
+*.nds
+*.srl
+*.pak
+*.sav
+
+# Left behind by programs
+__pycache__/
+*.blend[0-9]*
+*.orig
+*.bak
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

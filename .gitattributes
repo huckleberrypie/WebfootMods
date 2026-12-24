@@ -1,0 +1,7 @@
+# The same line ends on every system
+* text=auto eol=lf
+
+*.blend binary
+*.dss binary
+*.dstex binary
+*.png binary
