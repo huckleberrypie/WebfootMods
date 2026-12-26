@@ -1,6 +1,3 @@
-# Made by tools/build_blender_addon.py and the add-on
-/output/
-
 # Files of the original game never belong into this repository.
 gamedata/
 AGWebfoot_unpacked/

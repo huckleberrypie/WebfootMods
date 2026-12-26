@@ -1,4 +1,4 @@
 <!-- A package that only replaces files. The folder game/ holds files with the names of the original ones, so no script is needed. -->
-<mod id="detective_kit" name="Detective Kit" version="1.0" api="1" author="Sample of the Demystified Port" license="GPL-3.0-or-later">
+<mod id="detective_kit" name="Detective Kit" version="1.0" api="1" author="Sample of the Demystified Port" license="CC0-1.0">
   <description>Kit in a trench coat, with a hat and a magnifying glass. She has a new model, a new texture and seven new animations. Her other outfits stay as they are.</description>
 </mod>

@@ -28,6 +28,6 @@ One more trap has no plate. It is in a corner.
 
 The guides that go with it are in the folder `docs` in the repository of the port: `making-areas.md`, `making-characters.md`, `lua-scripting.md` and `modding-guide.md`.
 
-Models and textures were made by a script, [meme_plaza.py](../tools/samples/meme_plaza.py). Running it again overwrites the Blender files, the models and `ui/plaza.png`, but not the scripts.
+Models and textures were made by a script, `samples/meme_plaza.py` in the repository of the tools. Running it again overwrites the Blender files, the models and `ui/plaza.png`, but not the scripts.
 
-Licence: GPL-3.0-or-later. Aunt Millie, Roger, Ruthie and the others are called by name and come from the player's own copy of the game. No file of the game is in this package.
+Licence: none needed, it is in the public domain ([CC0 1.0](../LICENSE)). Aunt Millie, Roger, Ruthie and the others are called by name and come from the player's own copy of the game. No file of the game is in this package.

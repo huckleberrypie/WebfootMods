@@ -19,4 +19,4 @@ To play it, switch the package on under **Mods**, then choose **Play** and **Use
 
 How it was made, step by step: `docs/making-mysteries.md` in the repository of the port. It is played automatically by `lilac.txt` and `lilac-wrong-proof.txt` in `tests/play` there, which give away the solution.
 
-Licence: GPL-3.0-or-later. Kit, Stirling, Uncle Hendrick and the others are called by name, and the places come from the player's own copy of the game. No file of the game is in this package.
+Licence: none needed, it is in the public domain ([CC0 1.0](../LICENSE)). Kit, Stirling, Uncle Hendrick and the others are called by name, and the places come from the player's own copy of the game. No file of the game is in this package.

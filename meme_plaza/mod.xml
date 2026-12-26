@@ -1,7 +1,7 @@
 <!-- A package with an area, a character, two things to collect, new texts and two add-ons to scripts of the game.
      All of it is explained in docs/modding-guide.md, docs/making-areas.md, docs/making-characters.md and docs/lua-scripting.md
      in the repository of the port. -->
-<mod id="meme_plaza" name="Meme Plaza" version="1.0" api="1" author="Sample of the Demystified Port" license="GPL-3.0-or-later">
+<mod id="meme_plaza" name="Meme Plaza" version="1.0" api="1" author="Sample of the Demystified Port" license="CC0-1.0">
   <description>A small square where everybody has caught a joke that has not been invented yet. A tin robot in the front yard knows the way, and so does "Free Play" in the menu.</description>
   <area name="Meme_Plaza" title="Meme Plaza" map="plaza.png" music="Generic_Outdoor1" entry="Entry01"/>
   <save flags="Flag_Meme_Plaza_Seen Flag_Meme_Plaza_Gate Flag_Meme_Plaza_Charged" numbers="Number_Meme_Plaza_Respects" items="Item_Meme_Plaza_Egg Item_Meme_Plaza_Spoon"/>

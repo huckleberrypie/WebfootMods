@@ -11,6 +11,6 @@ Kit in a trench coat, with a hat and a magnifying glass. The smallest kind of pa
 
 To change it, follow the quick start in `docs/making-characters.md` in the repository of the port.
 
-The model, texture and animations were made by a script, [detective_kit.py](../tools/samples/detective_kit.py). Running it again overwrites the Blender file and everything in `game`.
+The model, texture and animations were made by a script, `samples/detective_kit.py` in the repository of the tools. Running it again overwrites the Blender file and everything in `game`.
 
-Licence: GPL-3.0-or-later. Nothing in this package comes from the original game.
+Licence: none needed, it is in the public domain ([CC0 1.0](../LICENSE)). Nothing in this package comes from the original game.
