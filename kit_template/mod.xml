@@ -1,0 +1,5 @@
+<!-- An outfit to start from: copy the folder, give it an id and a name of its own, then paint and reshape it. See README.md -->
+<mod id="kit_template" name="Kit Template" version="1.0" api="1" license="CC0-1.0">
+  <description>An all-white outfit for Kit's trunk, meant as a template. It has as many triangles as Kit, her height and all seven movements.</description>
+  <outfit actor="Kit_Template" name="White Template"/>
+</mod>
